@@ -1,5 +1,30 @@
-# 💫 About Me:
-I am an aspiring student currently studying in VIT Vellore in Computer Science Engineering. I am a full stack developer and an AI ML Entusiast. I have done many projects and Looking forward to connect with people with similar mindsets and making a lot of open source contributions.
+## 👋 Hi there, I'm Pratham!
+
+🎓 **Computer Science Engineering student** at **VIT Vellore**  
+💻 **Full Stack Developer** | 🤖 **AI/ML Enthusiast**
+
+---
+
+### 🚀 About Me
+- Passionate about building **scalable, real-world applications**
+- Experienced in **full stack development** and exploring **AI/ML solutions**
+- Have worked on multiple projects across web development and machine learning
+- Actively looking to **collaborate**, **learn**, and contribute to **open-source projects**
+
+---
+
+### 🌱 Currently Working On
+- Enhancing my backend & system design skills  
+- Deepening my knowledge in **AI & Machine Learning**  
+- Making meaningful **open-source contributions**
+
+---
+
+### 🤝 Let’s Connect
+- Always open to collaborating with like-minded developers
+- Love discussing tech, startups, and innovative ideas
+
+⭐ *Feel free to check out my repositories and connect with me!*
 
 
 ## 🌐 Socials:
