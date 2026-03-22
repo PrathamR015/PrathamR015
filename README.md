@@ -1,21 +1,21 @@
 ## 👋 Hi there, I'm Pratham!
 
 🎓 **Computer Science Engineering student** at **VIT Vellore**  
-💻 **Full Stack Developer** | 🤖 **AI/ML Enthusiast**
+💻 **Full Stack Developer** | 🤖 **AI Engineer**
 
 ---
 
 ### 🚀 About Me
 - Passionate about building **scalable, real-world applications**
-- Experienced in **full stack development** and exploring **AI/ML solutions**
-- Have worked on multiple projects across web development and machine learning
+- Experienced in **full stack development** and exploring **AI Automation**
+- Have worked on multiple projects across web development, AI/ML and AI Automation
 - Actively looking to **collaborate**, **learn**, and contribute to **open-source projects**
 
 ---
 
 ### 🌱 Currently Working On
 - Enhancing my backend & system design skills  
-- Deepening my knowledge in **AI & Machine Learning**  
+- Deepening my knowledge in **AI Automation**  
 - Making meaningful **open-source contributions**
 
 ---
